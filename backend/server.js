@@ -24,16 +24,15 @@ app.use(
   })
 );
 
-// CORS configuration
+
 
 // CORS configuration
 const allowedOrigins = [
-  "https://virtual-medic.vercel.app",
+  "https://medx-one.vercel.app",
   "http://localhost:5173",
   "http://localhost:3000",
   "http://127.0.0.1:5173"
 ];
-
 app.use(
   cors({
     origin: (origin, callback) => {
